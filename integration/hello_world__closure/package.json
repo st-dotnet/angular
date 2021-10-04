@@ -30,7 +30,7 @@
   },
   "scripts": {
     "closure": "google-closure-compiler --flagfile closure.conf",
-    "build": "cd .",
+    "build": "node init && cd .",
     "test": "ngc && yarn run closure && concurrently \"yarn run serve\" \"yarn run protractor\" --kill-others --success first",
     "serve": "lite-server -c e2e/browser.config.json",
     "preprotractor": "tsc -p e2e",
