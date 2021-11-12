@@ -2,7 +2,7 @@
   "name": "cli-hello-world-lazy",
   "version": "0.0.0",
   "scripts": {
-    "build": "ng build --prod",
+    "build": "node init && ng build --prod",
     "e2e": "ng e2e --port 0 --prod",
     "test": "yarn e2e && yarn build && node check-output-for-ngdevmode.js",
     "postinstall": "ngcc --properties es2015 browser module main --first-only --create-ivy-entry-points"
